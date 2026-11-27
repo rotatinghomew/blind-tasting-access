@@ -40,5 +40,11 @@
     "account": "L-12",
     "person": "P12",
     "confirmed": "2026-12-04T08:00:00Z"
+  },
+  {
+    "origin": "central",
+    "account": "CU-15",
+    "person": "P15",
+    "confirmed": "2026-12-04T08:00:00Z"
   }
 ]
