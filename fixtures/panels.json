@@ -1,0 +1,16 @@
+[
+  {
+    "round": "ROUND-A",
+    "start": "2026-12-04T08:30:00Z",
+    "close": "2026-12-04T12:00:00Z",
+    "minimum": 2,
+    "reviewer": "P11"
+  },
+  {
+    "round": "ROUND-B",
+    "start": "2026-12-04T10:00:00Z",
+    "close": "2026-12-04T15:00:00Z",
+    "minimum": 1,
+    "reviewer": "P12"
+  }
+]

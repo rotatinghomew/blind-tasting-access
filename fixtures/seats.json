@@ -1,0 +1,58 @@
+[
+  {
+    "round": "ROUND-A",
+    "seat": "A1",
+    "origin": "partner",
+    "account": "PT-6",
+    "sample": "B-11",
+    "assigned": "2026-12-04T08:40:00Z"
+  },
+  {
+    "round": "ROUND-A",
+    "seat": "A2",
+    "origin": "central",
+    "account": "CU-3",
+    "sample": "B-11",
+    "assigned": "2026-12-04T08:40:00Z"
+  },
+  {
+    "round": "ROUND-A",
+    "seat": "A3",
+    "origin": "partner",
+    "account": "CU-8",
+    "sample": "B-12",
+    "assigned": "2026-12-04T08:43:00Z"
+  },
+  {
+    "round": "ROUND-A",
+    "seat": "A3",
+    "origin": "central",
+    "account": "CU-3",
+    "sample": "B-12",
+    "assigned": "2026-12-04T09:20:00Z"
+  },
+  {
+    "round": "ROUND-A",
+    "seat": "A4",
+    "origin": "lab",
+    "account": "L-11",
+    "sample": "B-13",
+    "assigned": "2026-12-04T08:45:00Z"
+  },
+  {
+    "round": "ROUND-A",
+    "seat": "A5",
+    "origin": "central",
+    "account": "CU-3",
+    "sample": "B-13",
+    "assigned": "2026-12-04T08:46:00Z"
+  },
+  {
+    "round": "ROUND-B",
+    "seat": "B1",
+    "origin": "central",
+    "account": "CU-3",
+    "sample": "B-11",
+    "assigned": "2026-12-04T10:10:00Z"
+  }
+]

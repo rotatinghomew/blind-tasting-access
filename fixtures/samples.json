@@ -1,0 +1,20 @@
+[
+  {
+    "sample": "B-11",
+    "cultivar": "香气试验甲",
+    "preparer": "P8",
+    "batch": "prep-1"
+  },
+  {
+    "sample": "B-12",
+    "cultivar": "成熟度对照乙",
+    "preparer": "P11",
+    "batch": "prep-2"
+  },
+  {
+    "sample": "B-13",
+    "cultivar": "风味对照丙",
+    "preparer": "P12",
+    "batch": "prep-3"
+  }
+]
