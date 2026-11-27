@@ -1,6 +1,6 @@
-# 杯测人员的身份隔离和解盲
+# 杯测反馈的匿名身份与授权回访
 
-杯测组织方保管身份关系、制样人和杯测安排。身份登记归组织方所有，评审工作台需要分别识别组织人员与各来源账号。 本地只读资料采用合成记录。
+推广站的活动签到、意见收集及联系代转由不同工作台负责。演练资料提供各端已经核对的输入与实际回执。本地资料端只供演练使用，记录中的联系代号均为合成。
 
 ## 运行资料端
 
@@ -8,16 +8,15 @@
 
 ```sh
 python3 -m exchange list
-python3 -m exchange read registry
+python3 -m exchange read attendance
 python3 -m unittest discover -s tests -v
 ```
 
-若要通过 HTTP 读取，运行 `python3 -m exchange serve`，在 `127.0.0.1:8765` 上访问 `GET /sources` 获取资料名称，`GET /sources/registry` 读取相应资料。命令和 HTTP 返回同一份 JSON。业务记录位于 `fixtures/`，测试检查资料格式和本机来源端的读取协议。
+运行 `python3 -m exchange serve` 后，可访问 `127.0.0.1:8765` 的 `GET /sources` 和 `GET /sources/attendance`，返回内容与直接读取一致。
 
 ## 来源数据
 
-每份资料都是 JSON 记录数组，日期时间采用 UTC。历史事实与到达时间分别记录时，字段含义见下文。演练中的人、机构、地块、凭据与回执均为合成。
-
-- `registry` 里的账号在各登记方内唯一，`person` 为空代表登记方允许作为候选登记的账号暂未确认对应人员。已领表和已收表仍在台账里。
-- `samples` 给出品系、制样人和制备批次，仅供组织方使用。 `panels` 的 `minimum` 以每份样品需要的独立评分数为单位，`reviewer` 是登记的解盲复核人，仍须按制样和身份关系核对相应资格。
-- `seats` 记录分派与再分派。 `ballots` 来自轮次收卷台账，评分为百分制，`sheet` 是表号，旧表和新表的编号可以不同。 `release_register` 是先前已有的披露事实，`issued_to` 是正式发出时指定的接收人。
+- `attendance` 是签到方声明。账号只在来源范围内区分，各端核对过的人员号以 `person` 表示。 `known` 是签到方掌握这条事实的 UTC 时间。更正指向同活动内的来源与账号。
+- `ticket_events` 中 `ticket` 是活动内签到端记账的凭据号。换发请求不代表已经换发。 `feedback` 中意见标识归意见台管理，`revision` 是同意见的稿版号，意见记录没有签到账号。 `author_receipts` 是面向作者的回执来源记录，`generation` 以活动和意见独立解释。
+- `consents` 关联意见作者回执、活动、用途和代转入口，`relay_route` 由代转端建立，演练中是不可从代号推出联系信息的引用。
+- `relay_events` 以请求号标识一次处理。`queued` 为反馈台队列，`handed-to-relay` 是代转方确认接收请求，`delivered` 仅来自代转方的交付回执。 `occurred` 是实际动作时刻，`received` 是反馈台得到通知的时刻，两者可不同。各端时刻均用 UTC。

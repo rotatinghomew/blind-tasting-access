@@ -1,0 +1,26 @@
+[
+  {
+    "ticket": "A-1",
+    "event": "issued",
+    "attendance": "EV41",
+    "time": "2026-12-04T09:10:00Z"
+  },
+  {
+    "ticket": "A-2",
+    "event": "issued",
+    "attendance": "EV43",
+    "time": "2026-12-04T09:11:00Z"
+  },
+  {
+    "ticket": "B-1",
+    "event": "issued",
+    "attendance": "EV45",
+    "time": "2026-12-04T09:14:00Z"
+  },
+  {
+    "ticket": "A-1",
+    "event": "replace-request",
+    "attendance": "EV42",
+    "time": "2026-12-04T10:20:00Z"
+  }
+]

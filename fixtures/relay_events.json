@@ -1,0 +1,37 @@
+[
+  {
+    "request": "RQ-A",
+    "consent": "C1",
+    "phase": "queued",
+    "occurred": "2026-12-04T09:45:00Z",
+    "received": "2026-12-04T09:45:00Z"
+  },
+  {
+    "request": "RQ-A",
+    "consent": "C1",
+    "phase": "handed-to-relay",
+    "occurred": "2026-12-04T10:15:00Z",
+    "received": "2026-12-04T10:15:00Z"
+  },
+  {
+    "request": "RQ-B",
+    "consent": "C1",
+    "phase": "queued",
+    "occurred": "2026-12-04T10:16:00Z",
+    "received": "2026-12-04T10:16:00Z"
+  },
+  {
+    "request": "RQ-A",
+    "consent": "C1",
+    "phase": "delivered",
+    "occurred": "2026-12-04T10:22:00Z",
+    "received": "2026-12-04T10:40:00Z"
+  },
+  {
+    "request": "RQ-C",
+    "consent": "C2",
+    "phase": "queued",
+    "occurred": "2026-12-04T10:24:00Z",
+    "received": "2026-12-04T10:24:00Z"
+  }
+]

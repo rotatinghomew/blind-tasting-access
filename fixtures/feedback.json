@@ -1,0 +1,30 @@
+[
+  {
+    "activity": "CUP-1",
+    "entry": "F1",
+    "revision": 1,
+    "body": "浅烘时还想试试日晒批",
+    "received": "2026-12-04T09:22:00Z"
+  },
+  {
+    "activity": "CUP-1",
+    "entry": "F1",
+    "revision": 2,
+    "body": "想比较同批日晒和水洗",
+    "received": "2026-12-04T09:35:00Z"
+  },
+  {
+    "activity": "CUP-1",
+    "entry": "F2",
+    "revision": 1,
+    "body": "需要确认海拔记录",
+    "received": "2026-12-04T09:23:00Z"
+  },
+  {
+    "activity": "CUP-2",
+    "entry": "F3",
+    "revision": 1,
+    "body": "希望补充粗磨评分",
+    "received": "2026-12-04T09:24:00Z"
+  }
+]

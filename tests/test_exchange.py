@@ -8,7 +8,7 @@ from http.server import ThreadingHTTPServer
 
 import exchange
 
-EXPECTED_SOURCES = ('ballots', 'panels', 'registry', 'release_register', 'samples', 'seats')
+EXPECTED_SOURCES = ('attendance', 'author_receipts', 'consents', 'feedback', 'relay_events', 'ticket_events')
 
 
 class SourcesTest(TestCase):

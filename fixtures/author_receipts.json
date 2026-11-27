@@ -1,0 +1,23 @@
+[
+  {
+    "receipt": "P1-10",
+    "activity": "CUP-1",
+    "entry": "F1",
+    "generation": 1,
+    "issued": "2026-12-04T09:22:00Z"
+  },
+  {
+    "receipt": "P1-20",
+    "activity": "CUP-1",
+    "entry": "F2",
+    "generation": 1,
+    "issued": "2026-12-04T09:23:00Z"
+  },
+  {
+    "receipt": "P2-30",
+    "activity": "CUP-2",
+    "entry": "F3",
+    "generation": 1,
+    "issued": "2026-12-04T09:24:00Z"
+  }
+]

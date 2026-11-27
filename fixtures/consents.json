@@ -1,0 +1,42 @@
+[
+  {
+    "consent": "C1",
+    "entry": "F1",
+    "receipt": "P1-10",
+    "activity": "CUP-1",
+    "purpose": "processing-question",
+    "relay_route": "relay-81",
+    "event": "granted",
+    "time": "2026-12-04T09:40:00Z"
+  },
+  {
+    "consent": "C1",
+    "entry": "F1",
+    "receipt": "P1-10",
+    "activity": "CUP-1",
+    "purpose": "processing-question",
+    "relay_route": "relay-81",
+    "event": "withdrawn",
+    "time": "2026-12-04T10:30:00Z"
+  },
+  {
+    "consent": "C2",
+    "entry": "F3",
+    "receipt": "P2-30",
+    "activity": "CUP-2",
+    "purpose": "grind-question",
+    "relay_route": "relay-15",
+    "event": "granted",
+    "time": "2026-12-04T09:40:00Z"
+  },
+  {
+    "consent": "C3",
+    "entry": "F1",
+    "receipt": "P1-10",
+    "activity": "CUP-1",
+    "purpose": "seedling-question",
+    "relay_route": "relay-84",
+    "event": "granted",
+    "time": "2026-12-04T10:50:00Z"
+  }
+]

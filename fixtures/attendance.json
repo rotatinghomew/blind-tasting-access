@@ -1,0 +1,47 @@
+[
+  {
+    "event": "EV41",
+    "activity": "CUP-1",
+    "origin": "station",
+    "account": "ST-1",
+    "person": "P41",
+    "known": "2026-12-04T09:00:00Z",
+    "relation": "confirmed"
+  },
+  {
+    "event": "EV42",
+    "activity": "CUP-1",
+    "origin": "partner",
+    "account": "CO-9",
+    "person": "P41",
+    "known": "2026-12-04T09:03:00Z",
+    "relation": "confirmed"
+  },
+  {
+    "event": "EV43",
+    "activity": "CUP-1",
+    "origin": "partner",
+    "account": "CO-3",
+    "person": "P48",
+    "known": "2026-12-04T09:04:00Z",
+    "relation": "confirmed"
+  },
+  {
+    "event": "EV44",
+    "activity": "CUP-1",
+    "origin": "partner",
+    "account": "CO-3",
+    "person": "P41",
+    "known": "2026-12-04T11:30:00Z",
+    "relation": "corrected"
+  },
+  {
+    "event": "EV45",
+    "activity": "CUP-2",
+    "origin": "station",
+    "account": "ST-1",
+    "person": "P41",
+    "known": "2026-12-04T09:12:00Z",
+    "relation": "confirmed"
+  }
+]
